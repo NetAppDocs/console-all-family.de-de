@@ -1,0 +1,35 @@
+---
+product-family:
+  title: NetApp Console und NetApp Console lokale Bereitstellung
+  lead: NetApp bietet zwei Möglichkeiten, seine einheitliche Speichermanagement-Plattform
+    mit NetApp Console und NetApp Console local deployment zu betreiben. Beide basieren
+    auf einer gemeinsamen Grundlage, unterscheiden sich jedoch in Architektur, Konnektivität,
+    Funktionsumfang und Betriebsmodell.
+  summary: 'NetApp bietet zwei Möglichkeiten, seine einheitliche Speichermanagement-Plattform
+    zu betreiben: NetApp Console und NetApp Console lokale Bereitstellung. Beide basieren
+    auf einer gemeinsamen Grundlage, unterscheiden sich jedoch in Architektur, Konnektivität,
+    Funktionsumfang und Betriebsmodell.'
+  sidebarlinks:
+  - title: Alle
+    tags: all
+    class: active
+  - title: NetApp Console
+    tags: console
+  - title: NetApp Console lokale Bereitstellung
+    tags: console-local
+  tiles:
+  - title: Informationen zu NetApp Console und NetApp Console lokale Bereitstellung
+    url: "/intro-family.html"
+    summary: Vergleich der lokalen NetApp Console-Bereitstellung mit der NetApp Console.
+    tags: all, console, console-local
+  - title: NetApp Console
+    url: "../console-family/index.html"
+    summary: Informationen darüber, wie die NetApp Console bei der Verwaltung Ihrer
+      hybriden Cloud-Speicherumgebung unterstützt.
+    tags: console, all
+  - title: NetApp Console lokale Bereitstellung
+    url: "../console-local-family/index.html"
+    summary: Informationen darüber, wie die lokale Bereitstellung von NetApp Console
+      Teams eine intelligente Flottenverwaltung in On-Premises-Umgebungen über eine
+      sichere Steuerungsebene bietet.
+    tags: console-local, all
