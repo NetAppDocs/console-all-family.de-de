@@ -19,7 +19,7 @@ product-family:
     tags: console-local
   tiles:
   - title: Informationen zu NetApp Console und NetApp Console lokale Bereitstellung
-    url: "/intro-family.html"
+    url: intro-family.html
     summary: Vergleich der lokalen NetApp Console-Bereitstellung mit der NetApp Console.
     tags: all, console, console-local
   - title: NetApp Console
