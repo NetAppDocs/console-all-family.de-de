@@ -25,12 +25,12 @@ product-family:
     tags: all, console, console-local
   - title: Informationen zur NetApp Console
     url: "../console-family/index.html"
-    summary: Informationen darüber, wie die NetApp Console bei der Verwaltung Ihrer
-      hybriden Cloud-Speicherumgebung unterstützt.
+    summary: Entdecken Sie, wie NetApp Console Ihnen beim Managen Ihrer Hybrid Cloud
+      Storage Umgebung hilft.
     tags: console, all
   - title: Informationen zur lokalen Bereitstellung der NetApp Console
     url: "../console-local-family/index.html"
-    summary: Informationen darüber, wie die lokale Bereitstellung von NetApp Console
-      Teams eine intelligente Flottenverwaltung in On-Premises-Umgebungen über eine
-      sichere Steuerungsebene bietet.
+    summary: Die lokale Deployment von NetApp Console bietet Teams in On-Premises-Umgebungen
+      eine intelligente Managbarkeit der Storage-Umgebung über eine einzige sichere
+      Kontrollebene.
     tags: console-local, all

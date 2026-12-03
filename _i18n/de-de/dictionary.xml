@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetApp bietet zwei Möglichkeiten, seine einheitliche Speichermanagement-Plattform zu betreiben: NetApp Console und NetApp Console lokale Bereitstellung. Beide basieren auf einer gemeinsamen Grundlage, unterscheiden sich jedoch in Architektur, Konnektivität, Funktionsumfang und Betriebsmodell.</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console und NetApp Console lokale Bereitstellung</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">Alle</block>
-  <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">Informationen darüber, wie die NetApp Console bei der Verwaltung Ihrer hybriden Cloud-Speicherumgebung unterstützt.</block>
-  <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">Informationen darüber, wie die lokale Bereitstellung von NetApp Console Teams eine intelligente Flottenverwaltung in On-Premises-Umgebungen über eine sichere Steuerungsebene bietet.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">Informationen zur lokalen Bereitstellung der NetApp Console</block>
   <block id="dad0d3e68d548dfae227d7773de88893" category="summary">Vergleich von NetApp Console (SaaS) mit NetApp Console local deployment, einer selbstgehosteten virtuellen Maschine (VM) für ONTAP, StorageGRID und E-Series Systeme.</block>
   <block id="0987cd93e23263995c645ae66e101eb6" category="admonition">NetApp Console ist die richtige Wahl, wenn Sie Cloud- und On-Premises-Umgebungen managen und möchten, dass NetApp die Plattforminfrastruktur übernimmt. NetApp Console local deployment ist die richtige Wahl, wenn Sie eine große On-Premises-Storage-Umgebung managen und ein richtliniengesteuertes Storage-Management sowie Verwaltungsdatenverkehr benötigen, der in Ihrer eigenen Infrastruktur verbleibt.</block>
@@ -79,4 +77,6 @@
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">Console lokale Deployment VM</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">Der Verwaltungsdatenverkehr verbleibt in Ihrer Umgebung, mit Ausnahme von AutoSupport Nachrichten, Backup and Recovery Backups in Amazon S3 oder Azure Blob Storage sowie Anfragen an den von Ihnen konfigurierten Endpunkt für große Sprachmodelle</block>
   <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">Die Unterschiede zwischen NetApp Console lokalem Deployment und NetApp Console.</block>
+  <block id="dab7430adb983e1aa85bb53341eb54a2" category="sidebar">Entdecken Sie, wie NetApp Console Ihnen beim Managen Ihrer Hybrid Cloud Storage Umgebung hilft.</block>
+  <block id="3f5eb798fc6d1484e3c504b9929eabf6" category="sidebar">Die lokale Deployment von NetApp Console bietet Teams in On-Premises-Umgebungen eine intelligente Managbarkeit der Storage-Umgebung über eine einzige sichere Kontrollebene.</block>
 </blocks>
