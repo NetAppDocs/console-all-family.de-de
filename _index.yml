@@ -18,16 +18,17 @@ product-family:
   - title: NetApp Console lokale Bereitstellung
     tags: console-local
   tiles:
-  - title: Informationen zu NetApp Console und NetApp Console lokale Bereitstellung
+  - title: Vergleich der NetApp Console und der NetApp Console lokalen Bereitstellung
     url: intro-family.html
-    summary: Vergleich der lokalen NetApp Console-Bereitstellung mit der NetApp Console.
+    summary: Die Unterschiede zwischen NetApp Console lokalem Deployment und NetApp
+      Console.
     tags: all, console, console-local
-  - title: NetApp Console
+  - title: Informationen zur NetApp Console
     url: "../console-family/index.html"
     summary: Informationen darüber, wie die NetApp Console bei der Verwaltung Ihrer
       hybriden Cloud-Speicherumgebung unterstützt.
     tags: console, all
-  - title: NetApp Console lokale Bereitstellung
+  - title: Informationen zur lokalen Bereitstellung der NetApp Console
     url: "../console-local-family/index.html"
     summary: Informationen darüber, wie die lokale Bereitstellung von NetApp Console
       Teams eine intelligente Flottenverwaltung in On-Premises-Umgebungen über eine

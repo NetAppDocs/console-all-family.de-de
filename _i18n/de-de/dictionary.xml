@@ -54,8 +54,6 @@
   <block id="e530c3842e1a5df5bdcfc6a55e8c5d48" category="sidebar">NetApp bietet zwei Möglichkeiten, seine einheitliche Speichermanagement-Plattform zu betreiben: NetApp Console und NetApp Console lokale Bereitstellung. Beide basieren auf einer gemeinsamen Grundlage, unterscheiden sich jedoch in Architektur, Konnektivität, Funktionsumfang und Betriebsmodell.</block>
   <block id="4b52952752b150bbdc82bf93e2904205" category="sidebar">NetApp Console und NetApp Console lokale Bereitstellung</block>
   <block id="b1c94ca2fbc3e78fc30069c8d0f01680" category="sidebar">Alle</block>
-  <block id="5d36c82351500fc236fe9d9691648f1a" category="sidebar">Informationen zu NetApp Console und NetApp Console lokale Bereitstellung</block>
-  <block id="5cd0a80889caa5e2b927a2adbed539cf" category="sidebar">Vergleich der lokalen NetApp Console-Bereitstellung mit der NetApp Console.</block>
   <block id="5a019da3367b24bc2b788313b9b9707e" category="sidebar">Informationen darüber, wie die NetApp Console bei der Verwaltung Ihrer hybriden Cloud-Speicherumgebung unterstützt.</block>
   <block id="7fcb017442ae9c2cb27559e9f3b952a7" category="sidebar">Informationen darüber, wie die lokale Bereitstellung von NetApp Console Teams eine intelligente Flottenverwaltung in On-Premises-Umgebungen über eine sichere Steuerungsebene bietet.</block>
   <block id="e8823bef19fa13439f3ec13fdb71c5bb" category="sidebar">Informationen zur lokalen Bereitstellung der NetApp Console</block>
@@ -80,4 +78,5 @@
   <block id="71a46466d77d0cd5d50207eac1b0c7fb" category="cell">NetApp Console Applikation (Internet- oder VM-Zugriff)</block>
   <block id="9fa7efb17129a6005852b17bc36e6f80" category="cell">Console lokale Deployment VM</block>
   <block id="35002e1151d3e594f5c4f20b6a015e90" category="cell">Der Verwaltungsdatenverkehr verbleibt in Ihrer Umgebung, mit Ausnahme von AutoSupport Nachrichten, Backup and Recovery Backups in Amazon S3 oder Azure Blob Storage sowie Anfragen an den von Ihnen konfigurierten Endpunkt für große Sprachmodelle</block>
+  <block id="3400d2c376fc2e45791a142826cadb39" category="sidebar">Die Unterschiede zwischen NetApp Console lokalem Deployment und NetApp Console.</block>
 </blocks>
